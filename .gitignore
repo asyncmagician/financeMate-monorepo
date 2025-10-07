@@ -1,0 +1,28 @@
+# Node
+node_modules/
+pnpm-lock.yaml
+
+# Builds
+.dist/
+dist/
+.next/
+.output/
+.nuxt/
+.cache/
+.vite/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store

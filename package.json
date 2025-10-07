@@ -1,0 +1,16 @@
+{
+  "name": "financeMate",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.11.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter ./apps/* run dev",
+    "build": "pnpm -r --filter ./apps/* run build",
+    "start": "pnpm -r --filter ./apps/* run start",
+    "lint": "echo \"(todo) lint root + packages\"",
+    "format": "echo \"(todo) prettier root + packages\""
+  },
+  "devDependencies": {
+  }
+}
